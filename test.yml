@@ -1,0 +1,10 @@
+---
+- name: Playbook
+  hosts: localhost
+  become: true
+
+  tasks:
+    - name: test playbook
+      debug:
+        msg: "Wassup"
+
